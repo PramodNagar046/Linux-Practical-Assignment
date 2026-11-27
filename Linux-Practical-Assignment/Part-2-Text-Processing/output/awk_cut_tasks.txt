@@ -1,0 +1,45 @@
+--- Names and departments
+Rahul,DevOps
+Amit,Testing
+Priya,DevOps
+John,Support
+Neha,Testing
+Arun,DevOps
+Meena,Support
+Kiran,Testing
+
+--- DevOps employees
+101,Rahul,DevOps,45000,Bangalore
+103,Priya,DevOps,55000,Pune
+106,Arun,DevOps,60000,Hyderabad
+
+--- Salary greater than 40000
+101,Rahul,DevOps,45000,Bangalore
+103,Priya,DevOps,55000,Pune
+106,Arun,DevOps,60000,Hyderabad
+108,Kiran,Testing,42000,Chennai
+
+--- Employees in Bangalore
+101,Rahul,DevOps,45000,Bangalore
+105,Neha,Testing,40000,Bangalore
+
+--- Employees per department
+      3 DevOps
+      2 Support
+      3 Testing
+
+--- Highest salary
+106,Arun,DevOps,60000,Hyderabad
+
+--- Sorted by salary, lowest first
+104,John,Support,30000,Chennai
+107,Meena,Support,32000,Pune
+102,Amit,Testing,35000,Hyderabad
+105,Neha,Testing,40000,Bangalore
+108,Kiran,Testing,42000,Chennai
+101,Rahul,DevOps,45000,Bangalore
+103,Priya,DevOps,55000,Pune
+106,Arun,DevOps,60000,Hyderabad
+
+--- Total number of employees
+8

@@ -1,0 +1,25 @@
+===== Server health report =====
+Generated: 2026-11-27 10:51:46 UTC
+Hostname:  ip-172-31-47-194
+
+--- Uptime ---
+up 22 hours, 18 minutes
+
+--- Root filesystem ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.7G  2.3G  4.4G  34% /
+Usage: 34%
+
+--- Memory ---
+Available: 548 MB of 908 MB total
+
+--- Top 5 processes by CPU ---
+    PID USER     %CPU %MEM COMMAND
+   8224 root      0.1  0.0 kworker/u8:0-events_unbound
+   8128 root      0.1  0.0 kworker/u8:2-events_unbound
+   1096 root      0.0  2.2 ssm-agent-worke
+   8371 ubuntu    0.0  0.8 sshd-session
+   7689 root      0.0  0.0 kworker/0:1-events
+
+--- Application check: nonexistentapp ---
+ALERT: nonexistentapp is not running

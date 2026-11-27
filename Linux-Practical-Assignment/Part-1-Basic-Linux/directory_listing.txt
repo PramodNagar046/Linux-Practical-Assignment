@@ -1,0 +1,25 @@
+/opt/company:
+total 16
+drwxr-xr-x 2 ubuntu ubuntu 4096 Nov 27 00:55 backup
+drwxr-x--- 2 ubuntu ubuntu 4096 Nov 26 14:11 config
+-rw-rw-r-- 1 ubuntu ubuntu    0 Nov 27 01:05 directory_listing.txt
+drwxr-xr-x 2 ubuntu ubuntu 4096 Nov 27 00:55 logs
+drwxr-x--- 2 ubuntu ubuntu 4096 Nov 26 14:11 scripts
+
+/opt/company/backup:
+total 0
+-rw-rw-r-- 1 ubuntu ubuntu 0 Nov 27 00:53 application.log
+-rw-rw-r-- 1 ubuntu ubuntu 0 Nov 27 00:44 debug.log
+
+/opt/company/config:
+total 0
+
+/opt/company/logs:
+total 0
+-rw-rw-r-- 1 ubuntu ubuntu 0 Nov 27 00:44 access.log
+-rw-r----- 1 ubuntu ubuntu 0 Nov 27 00:44 app-2026.log
+-rw-rw-r-- 1 ubuntu ubuntu 0 Nov 27 00:44 error.log
+-rw-rw-r-- 1 ubuntu ubuntu 0 Nov 27 00:44 system.log
+
+/opt/company/scripts:
+total 0

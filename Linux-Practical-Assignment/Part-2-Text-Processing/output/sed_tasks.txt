@@ -1,0 +1,32 @@
+--- server_critical.log
+INFO Application started
+INFO User login successful
+CRITICAL Database connection failed
+WARNING Disk usage reached 80%
+INFO Backup completed
+CRITICAL Payment service unavailable
+CRITICAL Database connection timeout
+WARNING Memory usage reached 90%
+INFO Application restarted
+CRITICAL Server connection refused
+INFO User logout successful
+WARNING CPU usage reached 85%
+
+--- ERROR count: original vs new file
+server.log:            4
+server_critical.log:   0
+CRITICAL in new file:  4
+
+--- application_critical.log (used in Incident 2)
+10:00:01 INFO Application started
+10:01:10 INFO Database connected
+10:02:15 INFO User login successful
+10:03:20 CRITICAL Invalid database credentials
+10:04:30 CRITICAL Database connection refused
+10:05:40 WARNING Connection retry initiated
+10:06:50 CRITICAL Database connection timeout
+10:07:10 INFO Application retry started
+10:08:20 CRITICAL Connection pool exhausted
+10:09:30 WARNING Application response slow
+10:10:40 CRITICAL Database connection refused
+10:11:50 INFO Application shutdown

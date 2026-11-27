@@ -1,0 +1,45 @@
+Part 1 - Basic Linux commands
+Run on an Ubuntu Server (AWS EC2). Commands are shown in the order I ran them.
+
+# 1-2. Create /opt/company and its four directories
+sudo mkdir -p /opt/company
+sudo chown -R $USER:$USER /opt/company
+cd /opt/company
+mkdir logs backup scripts config
+ls -l /opt/company
+
+# 3. Five sample .log files
+touch logs/application.log logs/system.log logs/access.log logs/error.log logs/debug.log
+ls -l /opt/company/logs
+
+# 4. Copy application.log to backup, then rename the original
+cp logs/application.log backup/
+mv logs/application.log logs/app-2026.log
+ls -l logs backup
+
+# 5. Move one file from logs to backup
+mv logs/debug.log backup/
+ls -l logs backup
+
+# 6. Find all .log files under the company directory
+find /opt/company -name "*.log"
+
+# 7. Permissions, ownership and working directory
+pwd
+ls -l logs backup
+ls -ld /opt/company /opt/company/*
+stat logs/app-2026.log
+
+# 7b. Change permissions and ownership, then show the result
+chmod 750 scripts config
+chmod 640 logs/app-2026.log
+sudo chown -R $USER:$USER /opt/company
+ls -ld scripts config
+ls -l logs
+
+# 8. Save a directory listing and show the tree
+ls -lR /opt/company > /opt/company/directory_listing.txt
+cat /opt/company/directory_listing.txt
+sudo apt update
+sudo apt install -y tree
+tree /opt/company

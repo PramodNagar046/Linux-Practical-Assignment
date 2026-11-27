@@ -1,0 +1,35 @@
+--- All ERROR lines
+ERROR Database connection failed
+ERROR Payment service unavailable
+ERROR Database connection timeout
+ERROR Server connection refused
+
+--- Number of ERROR lines
+4
+
+--- All WARNING lines
+WARNING Disk usage reached 80%
+WARNING Memory usage reached 90%
+WARNING CPU usage reached 85%
+
+--- Lines containing Database
+ERROR Database connection failed
+ERROR Database connection timeout
+
+--- First five lines
+INFO Application started
+INFO User login successful
+ERROR Database connection failed
+WARNING Disk usage reached 80%
+INFO Backup completed
+
+--- Last three lines
+ERROR Server connection refused
+INFO User logout successful
+WARNING CPU usage reached 85%
+
+--- Search for error regardless of case
+ERROR Database connection failed
+ERROR Payment service unavailable
+ERROR Database connection timeout
+ERROR Server connection refused

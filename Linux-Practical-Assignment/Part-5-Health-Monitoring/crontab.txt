@@ -1,0 +1,2 @@
+# Bonus: run server_health.sh every day at 9:00 AM (server time zone)
+0 9 * * * /home/ubuntu/linux_assignment/server_health.sh sshd >> /home/ubuntu/linux_assignment/cron.log 2>&1
